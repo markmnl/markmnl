@@ -7,7 +7,7 @@ Connection to fmsg.ai 4930 port [tcp/fmsg] succeeded!
 
 ### 👋 About
 
-Principal Software Engineer in Perth, Western Australia, with 15+ years building and running critical systems. Most of that work lives off GitHub: cloud-native AWS platforms and AI-native engineering at **Fortescue**, dark-web data-leak detection at **EY**, and real-time IoT and supply-chain systems at **BHP**. Now I'm building **[fmsg](https://github.com/markmnl/fmsg)**, an open protocol for verifiable, federated messaging between people and AI agents.
+Principal Software Engineer in Perth, Western Australia, with 15+ years building and running critical systems. Most of that work lives off GitHub: cloud-native AWS platforms and AI-native engineering at **Fortescue**, dark-web data-leak detection at **EY**, and real-time IoT and supply-chain systems at **BHP**. I work across AWS and GCP, with Terraform and OpenTofu for infrastructure as code. Now I'm building **[fmsg](https://github.com/markmnl/fmsg)**, an open protocol for verifiable, federated messaging between people and AI agents.
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![.NET](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -15,6 +15,8 @@ Principal Software Engineer in Perth, Western Australia, with 15+ years building
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP%20%2F%20A2A-agents-000000?style=flat-square)
