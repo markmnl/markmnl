@@ -34,9 +34,8 @@ More fmsg: [docker stack](https://github.com/markmnl/fmsg-docker) · [A2A transp
 ### 🤝 Contributions
 
 - **[AzureAD/microsoft-authentication-library-for-js](https://github.com/AzureAD/microsoft-authentication-library-for-js/pull/6717)**: sample fix for MSAL.js
-- **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/pull/13545)**: added fmsg-mcp
 - **[gnomicstudios](https://github.com/gnomicstudios)**: Global Game Jam games (2013, 2025) and MonoGame fixes
 
 ### 📫 Contact
 
-[LinkedIn](https://linkedin.com/in/markmnl) · [markmnl@outlook.com](mailto:markmnl@outlook.com) · [fmsg.ai](https://fmsg.ai)
+[LinkedIn](https://linkedin.com/in/markmnl) · [fmsg.ai](https://fmsg.ai)
